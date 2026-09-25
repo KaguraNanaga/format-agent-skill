@@ -164,3 +164,13 @@ End-to-end validation completed on 2026-09-02 on Windows with Microsoft Word and
 
 - Graphical workbench: [format-agent-workbench](https://github.com/KaguraNanaga/format-agent-workbench)
 - Original hackathon version: [format-agent-01](https://github.com/KaguraNanaga/format-agent-01) (historical record only)
+
+## License and attribution
+
+This project is distributed under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is source-available for permitted noncommercial purposes and is not an OSI-approved open-source license. Commercial use is not licensed; contact the author for separate permission.
+
+Redistributions, modified versions, and derivative works must include the license terms or their official URL and preserve this notice:
+
+> Required Notice: Copyright 2026 KaguraNanaga. Original project: https://github.com/KaguraNanaga/format-agent-skill
+
+Forks may add truthful modification and contribution notices, but must not remove or replace the original attribution, project URL, or license, or present the original work as an independent creation. Third-party code, fonts, icons, templates, and other resources remain subject to their own licenses.

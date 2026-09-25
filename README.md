@@ -178,3 +178,13 @@ python main.py --style-pack us-legal-brief --target brief.docx --out output/brie
 
 - 图形工作台：[format-agent-workbench](https://github.com/KaguraNanaga/format-agent-workbench)
 - 黑客松初始版本：[format-agent-01](https://github.com/KaguraNanaga/format-agent-01)（仅作历史记录）
+
+## 授权与署名
+
+本项目采用 [PolyForm Noncommercial License 1.0.0](LICENSE)。这是允许查看、使用、修改和再分发的**非商业源码可用许可证**，不是 OSI 定义下的开源许可证。个人学习、研究、实验及许可证列明的非商业组织用途可以使用；商业用途未获本许可证授权，如需商业使用，请另行联系作者取得许可。
+
+再分发本项目的全部或部分内容、修改版或衍生作品时，必须一并提供许可证文本或其官方链接，并完整保留以下 `Required Notice`：
+
+> Required Notice: Copyright 2026 KaguraNanaga. Original project: https://github.com/KaguraNanaga/format-agent-skill
+
+可以注明修改者、修改日期和新增贡献，但不得删除或替换原作者声明、原项目链接及许可证，也不得将原项目冒充为修改者的独立原创。项目中引用的第三方代码、字体、图标和其他资源仍分别受其自身许可证约束。
